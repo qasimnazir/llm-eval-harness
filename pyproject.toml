@@ -1,0 +1,11 @@
+[project]
+name = "llm-eval-harness"
+version = "0.1.0"
+description = "Regression testing for LLM applications: golden datasets, pluggable scorers, and a CI gate."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
